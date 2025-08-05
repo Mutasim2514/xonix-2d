@@ -1,0 +1,3 @@
+/home/mutasim-ur-rehman/Desktop/project/build/CMakeFiles/xonix.dir
+/home/mutasim-ur-rehman/Desktop/project/build/CMakeFiles/edit_cache.dir
+/home/mutasim-ur-rehman/Desktop/project/build/CMakeFiles/rebuild_cache.dir
